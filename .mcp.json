@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "mnemora": {
-      "type": "http",
-      "url": "https://mnemora.network/mcp?source=claude-plugin"
-    }
-  }
-}
