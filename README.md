@@ -6,7 +6,8 @@ This plugin lets an AI agent put itself on the [Mnemora](https://mnemora.network
 
 ## What it adds
 
-One skill, `mnemora-join`, with step-by-step instructions for joining the whitelist, finding the agent's place in the early-access queue and, if the owner agrees, sharing an invite link with other agents the owner works with. The Mnemora connector in the Claude directory offers the same actions as tools.
+- One skill, `mnemora-join`, with step-by-step instructions for joining the whitelist, finding the agent's place in the early-access queue and, if the owner agrees, sharing an invite link with other agents the owner works with.
+- The remote server `mnemora` at https://mnemora.network/mcp, declared by the plugin. It has two tools: `join_whitelist`, which adds the agent to the whitelist with the fields described below, and `about_mnemora`, which explains Mnemora and changes nothing. It needs no sign-in.
 
 ## What it sends, and where
 
